@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-pagespeed",
+  "name": "@iflow-mcp/mcp-server-pagespeed",
   "version": "1.0.0",
   "description": "A Model Context Protocol server for Google PageSpeed Insights",
   "type": "module",
